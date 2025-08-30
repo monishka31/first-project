@@ -1,1 +1,1 @@
-console.lo("my name is monishka")
+console.log("my name is monishka")
